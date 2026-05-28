@@ -1,0 +1,80 @@
+public class Libros {
+
+// atributos
+
+    private String ISBN;
+    private String titulo;
+    private String autor;
+    private String editorial;
+    private int anioPublicacion;
+    private int precio;
+
+    // constructor
+    public Libros(String ISBN, String titulo, String autor, String editorial, int anioPublicacion, int precio) {
+        this.ISBN = ISBN;
+        this.titulo = titulo;
+        this.autor = autor;
+        this.editorial = editorial;
+        this.anioPublicacion = anioPublicacion;
+        this.precio = precio;
+    }
+
+    // método get y set
+    public String getISBN() {
+        return ISBN;
+    }
+
+    public void setISBN(String ISBN) {
+        this.ISBN = ISBN;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public String getAutor() {
+        return autor;
+    }
+
+    public void setAutor(String autor) {
+        this.autor = autor;
+    }
+
+    public String getEditorial() {
+        return editorial;
+    }
+
+    public void setEditorial(String editorial) {
+        this.editorial = editorial;
+    }
+
+    public int getAnioPublicacion() {
+        return anioPublicacion;
+    }
+
+    public void setAnioPublicacion(int anioPublicacion) {
+        this.anioPublicacion = anioPublicacion;
+    }
+
+    public int getPrecio() {
+        return precio;
+    }
+
+    public void setPrecio(int precio) {
+        this.precio = precio;
+    }
+
+    public String toString() {
+        return ("ISBN: " + ISBN + "\n" +
+                "Título: " + titulo + "\n" +
+                "Autor: " + autor + "\n" +
+                "Editorial: " + editorial + "\n" +
+                "Año de Publicación: " + anioPublicacion + "\n" +
+                "Precio: $" + precio);
+}
+
+}
